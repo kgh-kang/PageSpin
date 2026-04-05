@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "PageSpin",
+  "version": "1.0",
+  "description": "웹페이지를 자유롭게 회전시키는 Chrome 확장프로그램",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
